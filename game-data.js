@@ -8,7 +8,17 @@ window.GAME_DATA = {
   story: "Из Менделеевска исчезла Великая Периодическая Таблица. Без неё элементы перестали узнавать друг друга, химические связи рвутся, а реакции замирают. Реши 13 заданий, верни элементы на места — и Таблица засияет, а в городе наступит Новый год.",
   startDate: "2026-12-08",
   timeZone: "Europe/Moscow",
-  assets: {},
+  assets: {
+  "scene_day05.jpg": "scene_day11.jpg",
+  "scene_day06.jpg": "scene_day05.jpg",
+  "scene_day07.jpg": "scene_day08.jpg",
+  "scene_day08.jpg": "scene_day09.jpg",
+  "scene_day09.jpg": "scene_day10.jpg",
+  "scene_day10.jpg": "scene_day13.jpg",
+  "scene_day11.jpg": "scene_day12.jpg",
+  "scene_day12.jpg": "scene_day14.jpg",
+  "scene_day13.jpg": "scene_day15.jpg"
+},
   days: [
     {
       title: "Утверждения про алюминий",
